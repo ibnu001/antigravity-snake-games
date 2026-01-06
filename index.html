@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐍 Snake Lucu!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>🐍 Ular Lucu!</h1>
+            <div class="score-container">
+                <div class="score-board">
+                    <span class="score-label">Skor:</span>
+                    <span class="score-value" id="score">0</span>
+                </div>
+                <div class="high-score-board">
+                    <span class="score-label">🏆 Best:</span>
+                    <span class="score-value" id="highScore">0</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="game-wrapper">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div class="game-over-overlay" id="gameOverOverlay">
+                <div class="game-over-content">
+                    <span class="sad-snake">😢🐍</span>
+                    <h2>Game Over!</h2>
+                    <p>Skor Akhir: <span id="finalScore">0</span></p>
+                    <button class="play-again-btn" onclick="restartGame()">Main Lagi! 🎮</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <p class="instructions">Gunakan tombol panah ⬆️ ⬇️ ⬅️ ➡️ untuk bergerak</p>
+            <div class="button-group">
+                <button class="start-btn" id="startBtn" onclick="startGame()">Mulai! 🚀</button>
+                <div class="bot-controls">
+                    <select class="level-select" id="levelSelect">
+                        <option value="beginner">🐣 Beginner</option>
+                        <option value="mediocre">🎯 Mediocre</option>
+                        <option value="expert">🧠 Expert</option>
+                        <option value="god">👑 God Mode</option>
+                    </select>
+                    <button class="bot-btn" id="botBtn" onclick="startBotMode()">🤖 Bot Mode</button>
+                </div>
+            </div>
+            <div class="bot-stats" id="botStats">
+                <div class="stat-item">
+                    <span class="stat-label">🎮 Games:</span>
+                    <span class="stat-value" id="botGames">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">📊 Avg:</span>
+                    <span class="stat-value" id="botAvg">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">🔥 Best:</span>
+                    <span class="stat-value" id="botBest">0</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-controls">
+            <button class="control-btn up" onclick="changeDirection('up')">⬆️</button>
+            <div class="horizontal-controls">
+                <button class="control-btn left" onclick="changeDirection('left')">⬅️</button>
+                <button class="control-btn right" onclick="changeDirection('right')">➡️</button>
+            </div>
+            <button class="control-btn down" onclick="changeDirection('down')">⬇️</button>
+        </div>
+    </div>
+
+    <script src="bot.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
