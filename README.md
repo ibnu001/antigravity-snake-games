@@ -28,12 +28,14 @@ Game Snake klasik dengan tampilan modern dan **Bot AI yang bisa mencapai Perfect
 
 God Mode menggunakan **Hamiltonian Cycle** - jalur yang melewati setiap cell tepat satu kali dan kembali ke awal, menjamin 100% perfect score!
 
-## 🚀 Cara Main
+## 🚀 Cara Main (Demo Langsung)
 
-1. Buka `index.html` di browser
-2. Tekan **Mulai! 🚀** atau pilih level bot
-3. Gunakan ⬆️⬇️⬅️➡️ untuk kontrol manual
-4. Atau klik **🤖 Bot Mode** untuk melihat AI bermain
+Tidak perlu download! Kamu bisa langsung mencoba game ini melalui browser:
+
+1. **Buka Link Game:** Klik [**Snake**](https://ibnu001.github.io/antigravity-snake/)
+2. **Persiapan:** Setelah halaman terbuka, tekan tombol **Mulai! 🚀** atau pilih tingkat kesulitan Bot yang tersedia.
+3. **Kontrol Manual:** Gunakan tombol panah pada keyboard (**⬆️ ⬇️ ⬅️ ➡️**) untuk mengarahkan ular.
+4. **Mode AI:** Penasaran melihat komputer bermain? Klik tombol **🤖 Bot Mode** dan saksikan AI mencoba memecahkan rekor tertinggi!
 
 ## 📁 Struktur File
 
