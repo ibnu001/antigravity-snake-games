@@ -10,7 +10,6 @@ Game Snake klasik dengan tampilan modern dan **Bot AI yang bisa mencapai Perfect
 
 - 🎮 **Gameplay Klasik** - Kontrol dengan tombol panah
 - 🎨 **Visual Modern** - Gradien, animasi, dan efek partikel
-- 📱 **Responsive** - Mendukung desktop & mobile
 - 🤖 **Bot AI dengan 4 Level:**
 
 | Level | Strategi | Target Skor |
